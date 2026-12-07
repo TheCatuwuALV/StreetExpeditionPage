@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en-us">
   <head>
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
@@ -20,7 +20,7 @@
           </div>
         </div>
       </div>
-      <div id="unity-warning" role="status"> </div>
+      <div id="unity-warning"> </div>
       <div id="unity-footer">
         <div id="unity-logo-title-footer"></div>
         <div id="unity-fullscreen-button"></div>
@@ -29,6 +29,7 @@
     </div>
     <script>
       let canvas = document.querySelector("#unity-canvas");
+      let fullscreenContainer = document.querySelector("#unity-fullscreen-container");
 
       // Shows a temporary message banner/ribbon for a few seconds, or
       // a permanent error message on top of the canvas if type=='error'.
@@ -112,6 +113,10 @@
         // config.devicePixelRatio = 1;
 
 
+      } else {
+        // Desktop style: Render the game canvas container in a window that can be maximized to fullscreen:
+        fullscreenContainer.style.width = "1280px";
+        fullscreenContainer.style.height = "720px";
       }
 
 
@@ -134,13 +139,7 @@
                 };
 
               }).catch((message) => {
-                loadingContainer.style.display = "none";
-                const unavailable = String(message).includes("does not support WebGL");
-                const help = unavailable
-                  ? "Este navegador no admite WebGL. Prueba con un navegador de escritorio compatible o descarga la versión de Windows."
-                  : "No se pudo iniciar el juego. Recarga la página o usa la versión de Windows.";
-                unityShowBanner(help, "error");
-                console.error(message);
+                alert(message);
               });
             };
 

@@ -45,6 +45,7 @@
             <li><a href="#el-juego">El juego</a></li>
             <li><a href="#el-barrio">El barrio</a></li>
             <li><a href="#ren">Ren</a></li>
+            <li><a href="#gdd">GDD</a></li>
           </ul>
           <a class="action action-small action-solid" href="#jugar">Jugar</a>
         </nav>
@@ -408,26 +409,32 @@
               <h2>OFFICIAL GAMEPLAY TRAILER</h2>
               <p>StreetXpedition: Midnight Deliveries</p>
               <video controls playsinline preload="metadata">
-                <source src="./Videos/trailer.mp4" type="video/mp4" />
+                <source src="./videos/trailer.mp4" type="video/mp4" />
                 Tu navegador no soporta videos.
               </video>
               <p>Developed by CatChing</p>
             </article>
 
-            <article class="release-card" id="gdd" data-release="gdd">
+            <article class="release-card gdd-section" id="gdd" aria-labelledby="titulo-gdd">
               <div class="release-card-title">
-                <span
-                  class="feature-icon feature-icon--document"
-                  aria-hidden="true"
-                ></span>
-                <h3>Documento de diseño</h3>
+                <span class="feature-icon feature-icon--document" aria-hidden="true"></span>
+                <div>
+                  <p class="gdd-label">GAME DESIGN DOCUMENT · PDF</p>
+                  <h3 id="titulo-gdd">Documento de diseño del juego (GDD)</h3>
+                </div>
               </div>
-              <p data-release-note>
-                El GDD final en PDF está pendiente de publicación.
+              <p class="gdd-description">
+                Conoce el diseño de StreetXpedition: Midnight Deliveries, su concepto,
+                personajes, mecánicas y dirección artística.
               </p>
-              <a class="action action-outline" data-release-link hidden
-                >Descargar GDD (PDF)</a
-              >
+              <div class="actions gdd-actions">
+                <a class="action action-solid" href="./docs/GDD.pdf" target="_blank" rel="noopener noreferrer">
+                  Ver GDD (PDF)
+                </a>
+                <a class="action action-outline" href="./docs/GDD.pdf" download="StreetXpedition-GDD.pdf">
+                  Descargar GDD
+                </a>
+              </div>
             </article>
           </div>
         </div>

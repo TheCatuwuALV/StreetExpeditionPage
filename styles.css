@@ -601,3 +601,37 @@ kbd {
     letter-spacing: 3px;
     font-weight: 700;
 }
+
+
+/* GAME DESIGN DOCUMENT */
+.gdd-section {
+    grid-column: 1 / -1;
+    min-width: 0;
+    padding: clamp(1.25rem, 4vw, 2.6rem);
+    border-color: #774269;
+    border-radius: 8px;
+    background: radial-gradient(ellipse at 95% 0%, #32182e, transparent 65%),
+                linear-gradient(145deg, #131d29, #080b14);
+}
+.gdd-section .feature-icon {
+    color: var(--pink);
+    border-color: #774269;
+    background: #241229;
+    width: 3rem;
+    height: 3rem;
+}
+.gdd-section .gdd-label {
+    margin: 0 0 .35rem;
+    color: var(--pink);
+    font-family: ui-monospace, Menlo, Consolas, monospace;
+    font-size: .8rem;
+    font-weight: 700;
+    letter-spacing: .13em;
+}
+.gdd-section h3 { font-size: clamp(1.35rem, 3vw, 2.15rem); }
+.gdd-section .gdd-description { max-width: 65ch; margin-top: 1rem; }
+.gdd-actions { margin-top: 1.25rem; }
+.gdd-section .gdd-actions .action { margin-top: 0; }
+@media (max-width: 700px) {
+    .gdd-actions .action { width: 100%; }
+}

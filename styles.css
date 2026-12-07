@@ -568,3 +568,36 @@ kbd {
     transition-duration: .001ms !important;
   }
 }
+
+/* OFFICIAL TRAILER */
+.trailer-section {
+    grid-column: 1 / -1;
+    padding: clamp(20px, 4vw, 50px);
+    text-align: center;
+    background: linear-gradient(145deg, #131d29, #080b14);
+    border: 1px solid var(--cyan);
+    border-radius: 8px;
+}
+.trailer-section h2 {
+    max-width: none;
+    color: var(--cyan);
+    font-size: clamp(22px, 4vw, 36px);
+    text-shadow: 0 0 15px #55f2ee66;
+    letter-spacing: 2px;
+}
+.trailer-section video {
+    display: block;
+    width: 100%;
+    max-width: 1000px;
+    aspect-ratio: 16 / 9;
+    background: #080b14;
+    border: 2px solid var(--cyan);
+    border-radius: 8px;
+    box-shadow: 0 0 30px #55f2ee33;
+    margin: 25px auto;
+}
+.trailer-section p:last-child {
+    color: var(--pink);
+    letter-spacing: 3px;
+    font-weight: 700;
+}

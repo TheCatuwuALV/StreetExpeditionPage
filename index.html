@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b14">
+  <meta name="description" content="Sal de reparto con Ren. Conduce un scooter eléctrico por cuatro manzanas de neón en StreetExpedition: Midnight Deliveries.">
+  <meta property="og:title" content="StreetExpedition · Midnight Deliveries">
+  <meta property="og:description" content="La medianoche es tu turno. Repartos en scooter por un barrio de neón.">
+  <title>StreetExpedition · Midnight Deliveries</title>
+  <link rel="icon" href="assets/icono.png">
+  <link rel="preload" href="assets/logo.webp" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="release.js"></script>
+  <script defer src="main.js"></script>
+  <script defer src="ren.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#inicio" aria-label="StreetExpedition, inicio">
+        <img src="assets/logo.webp" alt="" width="166" height="52">
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" hidden>Menú</button>
+        <ul class="menu" id="menu">
+          <li><a href="#el-juego">El juego</a></li>
+          <li><a href="#el-barrio">El barrio</a></li>
+          <li><a href="#ren">Ren</a></li>
+        </ul>
+        <a class="action action-small action-solid" href="#jugar">Jugar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="titulo">
+      <img class="hero-art" data-screenshot="cover" width="1600" height="900" alt="" fetchpriority="high" hidden>
+      <div class="hero-route" aria-hidden="true"><span></span><span></span></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <h1 id="titulo">
+            <img src="assets/logo.webp" alt="StreetExpedition" width="620" height="193">
+            <span class="hero-subtitle">Midnight Deliveries</span>
+          </h1>
+          <p class="hero-line">La medianoche es tu turno.</p>
+          <p class="hero-description">Súbete al scooter de Ren, esquiva baches y entrega tus pedidos antes de quedarte sin batería.</p>
+          <div class="actions hero-actions">
+            <a class="action action-solid" href="#jugar"><span class="icon icon-play" aria-hidden="true"></span>Jugar y descargar</a>
+            <a class="action action-outline" href="#trailer" data-trailer-cta>Tráiler</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gameplay" id="el-juego" aria-labelledby="titulo-juego">
+      <div class="wrap">
+        <div class="section-intro split-intro">
+          <h2 id="titulo-juego">Recoge. Conduce.<br><em>Entrega.</em></h2>
+          <p>Eres Ren, el repartidor del turno nocturno. Cruza cuatro manzanas, busca atajos y decide cuándo vale la pena detenerte a recargar.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature">
+            <span class="feature-icon feature-icon--parcel" aria-hidden="true"></span>
+            <h3>El pedido va primero</h3>
+            <p>Recoge el paquete y llévalo hasta la zona iluminada de entrega. Cuida los pedidos frágiles en los tramos con baches.</p>
+          </article>
+          <article class="feature">
+            <span class="feature-icon feature-icon--battery" aria-hidden="true"></span>
+            <h3>Un poco más de carga</h3>
+            <p>Acelera con Shift cuando tengas vía libre. Si la batería cae, ubica la próxima recarga antes de seguir.</p>
+          </article>
+          <article class="feature">
+            <span class="feature-icon feature-icon--route" aria-hidden="true"></span>
+            <h3>Elige por dónde ir</h3>
+            <p>Usa el minimapa para orientarte. Una calle ancha da espacio para esquivar el tráfico y un callejón puede acortar la entrega.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section district" id="el-barrio" aria-labelledby="titulo-barrio">
+      <div class="wrap">
+        <div class="section-intro district-intro">
+          <h2 id="titulo-barrio">El barrio <em>de medianoche.</em></h2>
+          <p>Tres letreros te ayudan a orientarte entre calles y callejones.</p>
+        </div>
+        <div class="district-explorer">
+          <div class="district-tabs" role="tablist" aria-label="Edificios del barrio">
+            <button id="tab-noche" type="button" role="tab" aria-selected="true" aria-controls="panel-noche">NOCHE</button>
+            <button id="tab-24h" type="button" role="tab" aria-selected="false" aria-controls="panel-24h" tabindex="-1">24H</button>
+            <button id="tab-luna" type="button" role="tab" aria-selected="false" aria-controls="panel-luna" tabindex="-1">LUNA</button>
+          </div>
+          <div class="district-scene district-scene--noche" id="panel-noche" role="tabpanel" aria-labelledby="tab-noche" tabindex="0">
+            <img data-screenshot="noche" alt="Captura de NOCHE en StreetExpedition" width="1600" height="900" decoding="async" hidden>
+            <div class="district-caption">
+              <h3>NOCHE</h3>
+              <p>Dos pisos y un letrero ámbar que se refleja en la calle. Es uno de los destinos del turno de Ren.</p>
+            </div>
+          </div>
+          <div class="district-scene district-scene--24h" id="panel-24h" role="tabpanel" aria-labelledby="tab-24h" tabindex="0" hidden>
+            <img data-screenshot="24h" alt="Captura de 24H en StreetExpedition" width="1600" height="900" decoding="async" hidden>
+            <div class="district-caption">
+              <h3>24H</h3>
+              <p>El neón azul de la tienda de cuatro pisos destaca incluso cuando miras desde el otro lado de la calle.</p>
+            </div>
+          </div>
+          <div class="district-scene district-scene--luna" id="panel-luna" role="tabpanel" aria-labelledby="tab-luna" tabindex="0" hidden>
+            <img data-screenshot="luna" alt="Captura de LUNA en StreetExpedition" width="1600" height="900" decoding="async" hidden>
+            <div class="district-caption">
+              <h3>LUNA</h3>
+              <p>Siete pisos de altura y una luz fucsia que sobresale por encima de los techos del barrio.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dance" id="ren" aria-labelledby="titulo-ren">
+      <div class="wrap dance-layout">
+        <div class="dance-stage" id="pista-ren">
+          <div class="stage-scenery" aria-hidden="true"></div>
+          <canvas class="ren-canvas" id="ren-canvas" width="660" height="440" role="img" aria-label="Ren en 3D con su impermeable amarillo, casco de visor azul y mochila luminosa">Ren con su impermeable amarillo y casco de visor azul.</canvas>
+          <span class="stage-corner stage-corner--top" aria-hidden="true"></span>
+          <span class="stage-corner stage-corner--bottom" aria-hidden="true"></span>
+          <span class="stage-caption" id="movimiento-ren" aria-live="polite">En pausa</span>
+          <div class="dance-progress" aria-hidden="true"><span></span></div>
+        </div>
+        <div class="dance-copy">
+          <h2 id="titulo-ren">Ren <em>fuera de turno.</em></h2>
+          <p>En esta animación de la web, Ren empieza con una T-pose y termina haciendo el Griddy. El paquete puede esperar.</p>
+          <button class="action action-pink" id="bailar" type="button" aria-controls="pista-ren" hidden><span class="icon icon-play" aria-hidden="true"></span><span>Haz bailar a Ren</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section release" id="jugar" aria-labelledby="titulo-jugar">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2 id="titulo-jugar">¿Listo para <em>el turno?</em></h2>
+        </div>
+
+        <div class="release-grid">
+          <article class="release-card release-card--web" data-release="web">
+            <div class="release-card-title">
+              <span class="feature-icon feature-icon--screen" aria-hidden="true"></span>
+              <h3>Jugar en el navegador</h3>
+            </div>
+            <p data-release-note>La versión de Unity WebGL está pendiente de publicación.</p>
+            <button class="action action-solid" data-start-game type="button" hidden>Jugar en el navegador</button>
+            <details class="controls">
+              <summary>Controles básicos</summary>
+              <dl>
+                <div><dt><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></dt><dd>Moverte y conducir</dd></div>
+                <div><dt><kbd>E</kbd></dt><dd>Subir o bajar del scooter</dd></div>
+                <div><dt><kbd>Shift</kbd></dt><dd>Dar impulso al scooter</dd></div>
+                <div><dt><kbd>Espacio</kbd></dt><dd>Frenar al conducir</dd></div>
+              </dl>
+            </details>
+          </article>
+
+          <article class="release-card" data-release="windows">
+            <div class="release-card-title">
+              <span class="feature-icon feature-icon--download" aria-hidden="true"></span>
+              <h3>Descargar para Windows</h3>
+            </div>
+            <p data-release-note>El ejecutable está pendiente de publicación.</p>
+            <a class="action action-solid" data-release-link hidden>Descargar para Windows (.exe)</a>
+          </article>
+
+          <div class="game-player" data-game-player hidden>
+            <div class="player-toolbar">
+              <h3>StreetExpedition · Midnight Deliveries</h3>
+              <button class="action action-small action-outline" data-fullscreen type="button" hidden>Pantalla completa</button>
+            </div>
+            <iframe title="Jugar StreetExpedition" data-game-frame allow="fullscreen; gamepad" allowfullscreen></iframe>
+            <p data-game-status role="status"></p>
+          </div>
+
+          <article class="release-card" id="trailer" data-release="trailer">
+            <div class="release-card-title">
+              <span class="feature-icon feature-icon--film" aria-hidden="true"></span>
+              <h3>Tráiler</h3>
+            </div>
+            <p data-release-note>El video con gameplay está pendiente de publicación.</p>
+            <div class="trailer-player" data-trailer-player hidden></div>
+          </article>
+
+          <article class="release-card" id="gdd" data-release="gdd">
+            <div class="release-card-title">
+              <span class="feature-icon feature-icon--document" aria-hidden="true"></span>
+              <h3>Documento de diseño</h3>
+            </div>
+            <p data-release-note>El GDD final en PDF está pendiente de publicación.</p>
+            <a class="action action-outline" data-release-link hidden>Descargar GDD (PDF)</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#inicio" aria-label="StreetExpedition, volver al inicio">
+        <img src="assets/logo.webp" alt="" width="146" height="46" loading="lazy">
+      </a>
+      <p>Midnight Deliveries <span>·</span> Proyecto académico de Game Development</p>
+    </div>
+  </footer>
+</body>
+</html>
